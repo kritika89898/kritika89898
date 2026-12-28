@@ -1,15 +1,18 @@
-# 💫 About Me:
-Hi, I’m Kritika, a final-year BTech student passionate about software development, data structures and algorithms, web development, and machine learning. I enjoy building practical projects, improving my problem-solving skills, and learning technologies that help me grow as a developer. I’m currently focused on strengthening my fundamentals and creating impactful projects that reflect both my technical skills and creativity.<br>
+# Hi, I'm Kritika Bhanaria
 
+I built **ExamForge** to answer a common exam prep question. *Which topics come up year after year?* Students can browse past IGDTUW papers by subject and compare up to three years of questions in AI Studio.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/kritika-bhanaria-434242285/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kritikabhanariya101@gmail.com) 
+**[Try ExamForge](https://kritika89898.github.io/ExamForge/)** · [Explore the code](https://github.com/kritika89898/ExamForge) · [LinkedIn](https://www.linkedin.com/in/kritika-bhanaria-434242285/) · [Email](mailto:kritikabhanariya101@gmail.com)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=kritika89898&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=kritika89898&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=kritika89898&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Selected work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What I built |
+| --- | --- |
+| [ProToolsDirectory](https://github.com/kritika89898/protoolsdirectory) | A TypeScript app that lets people describe a task and search 100 browser tools. Community submissions go through a review queue. |
+| [FaithHinglish](https://github.com/kritika89898/FaithHinglish) | A model that summarizes Hindi-English conversations in English. I compared LoRA fine-tuning and preference optimization on 500 held-out dialogues. |
+| [Algorithms in C++](https://github.com/kritika89898/DSA) | Solutions grouped by topic, including a series on how transaction limits, fees and cooldowns change the stock trading problem. |
+
+## Tools I use
+
+**Languages** &nbsp; C++ · Python · TypeScript · JavaScript · SQL  
+**Web and machine learning** &nbsp; React · Next.js · FastAPI · PyTorch · scikit-learn
