@@ -1,18 +1,26 @@
-# Hi, I'm Kritika Bhanaria
+<img src="./profile-header.svg" width="100%" alt="Kritika Bhanaria — Software Engineering and Applied AI" />
 
-I built **ExamForge** to answer a common exam prep question. *Which topics come up year after year?* Students can browse past IGDTUW papers by subject and compare up to three years of questions in AI Studio.
+<p align="center">
+  <a href="https://kritika89898.github.io/ExamForge/"><strong>Try ExamForge</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/kritika-bhanaria-434242285/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:kritikabhanariya101@gmail.com">Email</a>
+</p>
 
-**[Try ExamForge](https://kritika89898.github.io/ExamForge/)** · [Explore the code](https://github.com/kritika89898/ExamForge) · [LinkedIn](https://www.linkedin.com/in/kritika-bhanaria-434242285/) · [Email](mailto:kritikabhanariya101@gmail.com)
+### [ExamForge](https://github.com/kritika89898/ExamForge) &nbsp; · &nbsp; Exam preparation
 
-## Selected work
+*Which topics keep showing up on exams?* I built ExamForge so IGDTUW students can find past papers by subject and use AI Studio to spot recurring topics across up to three years of questions.
 
-| Project | What I built |
-| --- | --- |
-| [ProToolsDirectory](https://github.com/kritika89898/protoolsdirectory) | A TypeScript app that lets people describe a task and search 100 browser tools. Community submissions go through a review queue. |
-| [FaithHinglish](https://github.com/kritika89898/FaithHinglish) | A model that summarizes Hindi-English conversations in English. I compared LoRA fine-tuning and preference optimization on 500 held-out dialogues. |
-| [Algorithms in C++](https://github.com/kritika89898/DSA) | Solutions grouped by topic, including a series on how transaction limits, fees and cooldowns change the stock trading problem. |
+### [ProToolsDirectory](https://github.com/kritika89898/protoolsdirectory) &nbsp; · &nbsp; Web development
 
-## Tools I use
+Describe a task to search **100 browser tools** and find a step-by-step guide. I built the search interface and a review queue for community submissions.
 
-**Languages** &nbsp; C++ · Python · TypeScript · JavaScript · SQL  
-**Web and machine learning** &nbsp; React · Next.js · FastAPI · PyTorch · scikit-learn
+### [FaithHinglish](https://github.com/kritika89898/FaithHinglish) &nbsp; · &nbsp; Language models
+
+I fine-tuned Qwen to summarize Hinglish conversations in English. On **500 held-out dialogues**, preference optimization improved ROUGE-L from **30.48 to 31.75** over the LoRA baseline.
+
+---
+
+**Languages** &nbsp; `C++` `Python` `TypeScript` `JavaScript` `SQL`  
+**Frameworks & libraries** &nbsp; `React` `Next.js` `FastAPI` `PyTorch`
+
+[Explore my C++ solutions →](https://github.com/kritika89898/DSA)
